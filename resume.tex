@@ -1,0 +1,233 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Deedy - One Page Two Column Resume
+% LaTeX Template
+% Version 1.2 (16/9/2014)
+%
+% Original author:
+% Debarghya Das (http://debarghyadas.com)
+%
+% Original repository:
+% https://github.com/deedydas/Deedy-Resume
+%
+% IMPORTANT: THIS TEMPLATE NEEDS TO BE COMPILED WITH XeLaTeX
+%
+% This template uses several fonts not included with Windows/Linux by
+% default. If you get compilation errors saying a font is missing, find the line
+% on which the font is used and either change it to a font included with your
+% operating system or comment the line out to use the default font.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% TODO:
+% 1. Integrate biber/bibtex for article citation under publications.
+% 2. Figure out a smoother way for the document to flow onto the next page.
+% 3. Add styling information for a "Projects/Hacks" section.
+% 4. Add location/address information
+% 5. Merge OpenFont and MacFonts as a single sty with options.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% CHANGELOG:
+% v1.1:
+% 1. Fixed several compilation bugs with \renewcommand
+% 2. Got Open-source fonts (Windows/Linux support)
+% 3. Added Last Updated
+% 4. Move Title styling into .sty
+% 5. Commented .sty file.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% Known Issues:
+% 1. Overflows onto second page if any column's contents are more than the
+% vertical limit
+% 2. Hacky space on the first bullet point on the second column.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\documentclass[]{deedy-resume-openfont}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     TITLE NAME
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%i am currently in the process of changing my name
+\namesection{Deborah}{Morris}{
+\href{mailto:deborahmorris129@gmail.com}{deborahmorris129@gmail.com} | 416.899.6566
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     COLUMN ONE
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{minipage}[t]{0.33\textwidth}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     LINKS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Links}
+\sectionsep
+Github:// \href{https://github.com/Deborah-Morris}{\bf Deborah-Morris} \\
+LinkedIn://  \href{https://www.linkedin.com/in/debbie-morris-comp-sci/}{\bf debbie-morris-comp-sci} \\
+\sectionsep
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     EDUCATION
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Education}
+\sectionsep
+\subsection{Carleton University}
+\descript{Bachelors of Computer Science}
+\location{Honours | Spring 2020 | Ottawa}
+\sectionsep
+\sectionsep
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     SKILLS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Skills}
+\sectionsep
+\subsection{Programming}
+Bash \textbullet{}  Python \textbullet{} Git Actions \textbullet{} C++
+\sectionsep
+\sectionsep
+\subsection{Communication}
+jira \textbullet{}  pull requests \textbullet{} slack \textbullet{} user manuals
+\sectionsep
+%\subsection{Certifications}
+%Pega Certified System Architect\\
+%Version 8.4|November 11, 2020
+%\sectionsep
+%\sectionsep
+%\sectionsep
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     COURSEWORK
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Coursework}
+\sectionsep
+\subsection{Undergraduate}
+Software Engineering \\
+Design and Analysis of Algorithms I, II\\
+Clusters and Multi-Core Processors\\
+Distributed Computing \\
+Computational Methods \\
+Technical Writing \\
+\sectionsep
+\sectionsep
+\sectionsep
+
+\section{references}
+\sectionsep
+\subsection {available upon request}
+\sectionsep
+not posted publicly
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     COLUMN TWO
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.66\textwidth}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     EXPERIENCE
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{work Experience}
+\sectionsep
+\runsubsection{SNO+ (Queens University)}
+\descript{| Data processing specialist}
+\location{February 2022  - now | \newline Kingston | Hybrid}
+\vspace{\topsep} % Hacky fix for awkward extra vertical space
+\sectionsep
+\begin{tightemize}
+\item responsible for data upload / backup and data processing
+\item converted these systems from Python 2 to python 3
+\item refactoring to improve readability and remove duplicates
+\item built a automated testing suite to enforce compatibility with both 2 and 3
+\item also helped unit test a automated detector control system
+\item wrote documentation and drew UML diagrams
+\item wrote bash scripts and wrapped commonly used ones with git actions
+\item gave weekly updates to the physicists and the subatomic computing alliance
+\end{tightemize}
+\sectionsep
+\sectionsep
+
+\runsubsection{netramark inc}
+\descript{| Software developer }
+\location{September 2020 - February 2022 (continuing as a consultant) | \newline Toronto | remote}
+\sectionsep
+\begin{tightemize}
+\item we went thought a few software stacks. the first version used Django and JS. then we tried java and react. finally we moved to AWS lambda and react.
+\item development of new features using internal and external data
+\item Unit testing and validation of new and existing features
+\item Integrating external APIs with internal data
+\item I have an NDA and can't talk about operational specifics
+\end{tightemize}
+\sectionsep
+\sectionsep
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     RESEARCH
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{School projects}
+\sectionsep
+\runsubsection{Honours Project}
+\descript{| Sublinear time graph colouring}
+\location{Summer 2019 | Carleton University  \newline Ottawa | remote }
+\sectionsep
+\begin{tightemize}
+\item Worked with \textbf{\href{https://carleton.ca/scs/people/evangelos-kranakis/}{Prof Evangelos Kranakis}}
+\item Based on: Sublinear Algorithms for ($\Delta$+1) Vertex Coloring. By: Sepehr Assadi, Yu Chen, Sanjeev Khanna. Published 2018.
+\item We wrote the first ever implementation a new sublinear time graph-colouring algorithm in \textbf{C++}
+\item The algorithm is based on the principle of graph sparsification.
+\item Found that it is O (log n) faster than the current state of the art
+\item This project is on my GitHub
+\end{tightemize}
+
+\sectionsep
+\sectionsep
+\runsubsection{Carleton Blackbird UAV}
+\descript{| Payload and Software Specialist }
+\location{Sept 2015 - April 2020 | \newline Ottawa | school team}
+\sectionsep
+\begin{tightemize}
+\item Team member of the Carleton Unmanned Aerial Vehicle Engineering team
+\item Worked as the team lead of software in 2019/2020, assigned tasks to other team members.
+\item I worked closely with hardware focused team members
+\item We won the 2016 and 2019 Innovation Award and came 3rd in 2019
+\end{tightemize}
+\sectionsep
+\sectionsep
+
+%\runsubsection{Parallel Sorting System}
+%\descript{}
+%\location{Fall 2018 | Ottawa}
+%\begin{tightemize}
+%\item Implemented a bucket and heap sorting algorithm in \textbf{C++} using \textbf{MPI}
+%\item The project sorted a data-set without ever having any one system hold more than twice its split of the data-set, allowing data-sets larger than the available RAM of one system to be sorted.
+%\item Unfortunately because this was an assignment I am not allowed to post this code.
+%\end{tightemize}
+\sectionsep
+\sectionsep
+
+\end{minipage}
+\end{document}  \documentclass[]{article}
